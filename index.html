@@ -1,0 +1,1566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Nurmo Mining Ltd | Premium African Gold Mining & Export</title>
+<meta name="description" content="Nurmo Mining Ltd – Kenya's premier gold mining and international export company. 23K 99% purity gold, 20kg monthly production, exporting to Dubai UAE and global markets."/>
+<meta name="keywords" content="gold mining Kenya, gold export Africa, 23K gold, Nurmo Mining, African gold, gold export Dubai"/>
+<meta property="og:title" content="Nurmo Mining Ltd | Trusted African Gold Mining & Export"/>
+<meta property="og:description" content="Kenya's most trusted gold mining and export company. Premium 23K 99% purity gold exported internationally."/>
+<meta property="og:type" content="website"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Rajdhani:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Nurmo Mining Ltd",
+  "description": "Premium gold mining and international export company based in Kenya",
+  "url": "https://nurmo-mining.com",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+254717182569",
+    "email": "nurmoenterprise@gmail.com",
+    "contactType": "Business Inquiries"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "KE"
+  }
+}
+</script>
+<style>
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #E8C97A;
+    --gold-bright: #FFD700;
+    --gold-dim: #8B6914;
+    --black: #060606;
+    --charcoal: #111111;
+    --charcoal-mid: #1a1a1a;
+    --charcoal-light: #222222;
+    --glass: rgba(255,255,255,0.04);
+    --glass-border: rgba(201,168,76,0.2);
+    --text-primary: #F5F0E8;
+    --text-secondary: #A89060;
+    --text-muted: #5A4A30;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; font-size: 16px; }
+
+  body {
+    background: var(--black);
+    color: var(--text-primary);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    overflow-x: hidden;
+    cursor: default;
+  }
+
+  /* ── LOADER ── */
+  #loader {
+    position: fixed; inset: 0; z-index: 9999;
+    background: var(--black);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+  }
+  #loader.hide { opacity: 0; visibility: hidden; }
+  .loader-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 300;
+    letter-spacing: 0.3em;
+    color: var(--gold);
+    animation: loaderPulse 1.5s ease-in-out infinite;
+  }
+  .loader-line {
+    width: 0; height: 1px; background: var(--gold);
+    margin-top: 1.5rem;
+    animation: loaderLine 2s ease forwards 0.5s;
+  }
+  .loader-sub {
+    font-family: 'Rajdhani', sans-serif;
+    letter-spacing: 0.5em; font-size: 0.65rem;
+    color: var(--text-secondary);
+    margin-top: 1rem;
+    text-transform: uppercase;
+    opacity: 0; animation: fadeInUp 1s ease forwards 1.5s;
+  }
+  @keyframes loaderLine { to { width: 220px; } }
+  @keyframes loaderPulse { 0%,100%{opacity:0.6} 50%{opacity:1} }
+  @keyframes fadeInUp { from{opacity:0;transform:translateY(10px)} to{opacity:1;transform:translateY(0)} }
+
+  /* ── PARTICLES ── */
+  #particles { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+  .particle {
+    position: absolute; width: 2px; height: 2px;
+    background: var(--gold); border-radius: 50%;
+    animation: floatParticle linear infinite;
+    opacity: 0;
+  }
+  @keyframes floatParticle {
+    0% { transform: translateY(100vh) translateX(0); opacity: 0; }
+    10% { opacity: 0.6; }
+    90% { opacity: 0.3; }
+    100% { transform: translateY(-10vh) translateX(var(--drift)); opacity: 0; }
+  }
+
+  /* ── NAVBAR ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    padding: 1.2rem 4vw;
+    display: flex; align-items: center; justify-content: space-between;
+    background: rgba(6,6,6,0.7);
+    backdrop-filter: blur(20px) saturate(180%);
+    border-bottom: 1px solid var(--glass-border);
+    transition: padding 0.3s ease, background 0.3s ease;
+  }
+  nav.scrolled { padding: 0.8rem 4vw; background: rgba(6,6,6,0.95); }
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem; font-weight: 600;
+    color: var(--gold); letter-spacing: 0.1em;
+    text-decoration: none;
+  }
+  .nav-logo span { font-weight: 300; color: var(--text-secondary); }
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+  .nav-links a {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.8rem; letter-spacing: 0.2em;
+    text-transform: uppercase; color: var(--text-secondary);
+    text-decoration: none; transition: color 0.3s ease;
+    position: relative;
+  }
+  .nav-links a::after {
+    content: ''; position: absolute; bottom: -4px; left: 0;
+    width: 0; height: 1px; background: var(--gold);
+    transition: width 0.3s ease;
+  }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-links a:hover::after { width: 100%; }
+  .nav-cta {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--black); background: var(--gold);
+    padding: 0.6rem 1.5rem; border: none; cursor: pointer;
+    text-decoration: none;
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+  .nav-cta:hover { background: var(--gold-light); transform: translateY(-1px); }
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+  .hamburger span { width: 24px; height: 1px; background: var(--gold); display: block; transition: all 0.3s; }
+  .mobile-menu {
+    display: none; position: fixed; inset: 0; z-index: 999;
+    background: rgba(6,6,6,0.98); backdrop-filter: blur(20px);
+    flex-direction: column; align-items: center; justify-content: center; gap: 2rem;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem; color: var(--text-primary); text-decoration: none;
+    letter-spacing: 0.1em; transition: color 0.3s;
+  }
+  .mobile-menu a:hover { color: var(--gold); }
+  .mobile-close { position: absolute; top: 1.5rem; right: 4vw; background: none; border: none; color: var(--gold); font-size: 2rem; cursor: pointer; }
+
+  /* ── SECTIONS ── */
+  section { position: relative; z-index: 1; }
+  .page { display: none; }
+  .page.active { display: block; }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh; position: relative;
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background-image: 
+      linear-gradient(to bottom, rgba(6,6,6,0.5) 0%, rgba(6,6,6,0.2) 40%, rgba(6,6,6,0.7) 100%),
+      url('https://images.unsplash.com/photo-1578836537282-3171d77f8632?w=1920&q=80');
+    background-size: cover; background-position: center;
+    animation: heroZoom 20s ease-in-out infinite alternate;
+  }
+  @keyframes heroZoom { from{transform:scale(1)} to{transform:scale(1.08)} }
+  .hero-overlay {
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse at center, transparent 0%, rgba(6,6,6,0.6) 100%);
+  }
+  .hero-content {
+    position: relative; z-index: 2; text-align: center;
+    padding: 0 4vw; max-width: 900px; margin: 0 auto;
+    padding-top: 6rem;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    border: 1px solid var(--glass-border);
+    background: var(--glass); backdrop-filter: blur(10px);
+    padding: 0.4rem 1.2rem; margin-bottom: 2rem;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.7rem; letter-spacing: 0.3em;
+    text-transform: uppercase; color: var(--gold);
+    animation: fadeInUp 1s ease forwards;
+  }
+  .hero-badge::before { content: '◆'; font-size: 0.5rem; }
+  .hero-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.8rem, 7vw, 6rem);
+    font-weight: 300; line-height: 1.1;
+    color: var(--text-primary);
+    letter-spacing: -0.01em;
+    animation: fadeInUp 1s ease forwards 0.3s;
+    opacity: 0;
+  }
+  .hero-title .gold-text { color: var(--gold); font-style: italic; }
+  .hero-sub {
+    margin-top: 1.5rem;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: clamp(0.9rem, 2vw, 1.15rem);
+    letter-spacing: 0.1em; color: var(--text-secondary);
+    max-width: 620px; margin-left: auto; margin-right: auto;
+    animation: fadeInUp 1s ease forwards 0.6s; opacity: 0;
+  }
+  .hero-divider {
+    width: 60px; height: 1px; background: var(--gold);
+    margin: 1.5rem auto;
+    animation: fadeInUp 1s ease forwards 0.8s; opacity: 0;
+  }
+  .hero-btns {
+    display: flex; flex-wrap: wrap; gap: 1rem;
+    justify-content: center; margin-top: 2.5rem;
+    animation: fadeInUp 1s ease forwards 1s; opacity: 0;
+  }
+  .btn-primary {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.8rem; letter-spacing: 0.25em; text-transform: uppercase;
+    background: var(--gold); color: var(--black);
+    padding: 1rem 2.5rem; border: none; cursor: pointer;
+    text-decoration: none; display: inline-block;
+    transition: all 0.3s ease; position: relative; overflow: hidden;
+  }
+  .btn-primary::after {
+    content: ''; position: absolute; inset: 0;
+    background: var(--gold-light); transform: translateX(-100%);
+    transition: transform 0.3s ease;
+  }
+  .btn-primary:hover::after { transform: translateX(0); }
+  .btn-primary span { position: relative; z-index: 1; }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(201,168,76,0.3); }
+  .btn-outline {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.8rem; letter-spacing: 0.25em; text-transform: uppercase;
+    background: transparent; color: var(--gold);
+    padding: 1rem 2.5rem; border: 1px solid var(--gold);
+    cursor: pointer; text-decoration: none; display: inline-block;
+    transition: all 0.3s ease;
+  }
+  .btn-outline:hover { background: rgba(201,168,76,0.1); transform: translateY(-2px); }
+  .btn-whatsapp {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.8rem; letter-spacing: 0.2em; text-transform: uppercase;
+    background: rgba(37,211,102,0.15); color: #25D366;
+    padding: 1rem 2rem; border: 1px solid rgba(37,211,102,0.3);
+    cursor: pointer; text-decoration: none; display: inline-flex;
+    transition: all 0.3s ease;
+  }
+  .btn-whatsapp:hover { background: rgba(37,211,102,0.25); transform: translateY(-2px); }
+
+  /* ── STATS TICKER ── */
+  .stats-bar {
+    background: rgba(201,168,76,0.06);
+    border-top: 1px solid var(--glass-border);
+    border-bottom: 1px solid var(--glass-border);
+    padding: 1.5rem 4vw;
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 1rem; text-align: center;
+  }
+  .stat-item { padding: 0.5rem; }
+  .stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 600; color: var(--gold);
+    line-height: 1;
+  }
+  .stat-label {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.65rem; letter-spacing: 0.3em;
+    text-transform: uppercase; color: var(--text-secondary);
+    margin-top: 0.3rem;
+  }
+  .stat-divider { width: 30px; height: 1px; background: var(--gold); margin: 0.4rem auto; }
+
+  /* ── SECTION SHARED ── */
+  .section-inner { max-width: 1200px; margin: 0 auto; padding: 6rem 4vw; }
+  .section-tag {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.65rem; letter-spacing: 0.4em;
+    text-transform: uppercase; color: var(--gold);
+    display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;
+  }
+  .section-tag::before { content: ''; width: 40px; height: 1px; background: var(--gold); display: block; }
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    font-weight: 300; line-height: 1.15;
+    color: var(--text-primary); letter-spacing: -0.01em;
+  }
+  .section-title em { color: var(--gold); font-style: italic; }
+  .section-desc {
+    font-size: 0.9rem; line-height: 1.9;
+    color: var(--text-secondary); max-width: 600px;
+    margin-top: 1.2rem;
+  }
+  .gold-line { width: 60px; height: 1px; background: var(--gold); margin: 2rem 0; }
+
+  /* ── GLASS CARD ── */
+  .glass-card {
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(20px);
+    padding: 2.5rem;
+    position: relative; overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+  }
+  .glass-card::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0;
+    height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    opacity: 0; transition: opacity 0.3s ease;
+  }
+  .glass-card:hover { transform: translateY(-5px); border-color: rgba(201,168,76,0.4); }
+  .glass-card:hover::before { opacity: 1; }
+  .card-icon {
+    width: 50px; height: 50px; border: 1px solid var(--glass-border);
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 1.5rem; color: var(--gold); font-size: 1.2rem;
+  }
+  .card-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem; font-weight: 400; color: var(--text-primary);
+    margin-bottom: 0.8rem;
+  }
+  .card-text { font-size: 0.85rem; line-height: 1.8; color: var(--text-secondary); }
+
+  /* ── GRID LAYOUTS ── */
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 3rem; align-items: center; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+
+  /* ── ABOUT ── */
+  .about-img {
+    position: relative; height: 500px; overflow: hidden;
+  }
+  .about-img img { width: 100%; height: 100%; object-fit: cover; }
+  .about-img::after {
+    content: ''; position: absolute; inset: 0;
+    border: 1px solid var(--glass-border);
+    background: linear-gradient(135deg, rgba(201,168,76,0.05), transparent);
+  }
+  .about-img-label {
+    position: absolute; bottom: 1.5rem; left: 1.5rem; z-index: 2;
+    background: rgba(6,6,6,0.8); backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border); padding: 0.8rem 1.2rem;
+    font-family: 'Rajdhani', sans-serif; font-size: 0.7rem;
+    letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold);
+  }
+
+  /* ── SERVICES ── */
+  .service-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem; font-weight: 300;
+    color: rgba(201,168,76,0.15);
+    line-height: 1; margin-bottom: 0.5rem;
+  }
+
+  /* ── PROCESS TIMELINE ── */
+  .timeline { position: relative; padding: 2rem 0; }
+  .timeline::before {
+    content: ''; position: absolute; left: 50%; top: 0; bottom: 0;
+    width: 1px; background: linear-gradient(to bottom, transparent, var(--gold), transparent);
+    transform: translateX(-50%);
+  }
+  .timeline-item {
+    display: grid; grid-template-columns: 1fr 60px 1fr;
+    gap: 2rem; align-items: center; margin-bottom: 3rem;
+  }
+  .timeline-item:nth-child(even) .timeline-content-left { order: 3; text-align: left; }
+  .timeline-item:nth-child(even) .timeline-content-right { order: 1; text-align: right; }
+  .timeline-dot {
+    width: 60px; height: 60px; border: 1px solid var(--gold);
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    background: var(--charcoal); color: var(--gold);
+    font-family: 'Cormorant Garamond', serif; font-size: 1.2rem;
+    position: relative; z-index: 2;
+  }
+  .timeline-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem; color: var(--text-primary); margin-bottom: 0.5rem;
+  }
+  .timeline-text { font-size: 0.85rem; line-height: 1.8; color: var(--text-secondary); }
+
+  /* ── GALLERY ── */
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 280px);
+    gap: 1rem;
+  }
+  .gallery-item { position: relative; overflow: hidden; }
+  .gallery-item:first-child { grid-column: span 2; }
+  .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+  .gallery-item:hover img { transform: scale(1.08); }
+  .gallery-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(6,6,6,0.7) 0%, transparent 60%);
+    opacity: 0; transition: opacity 0.3s ease;
+  }
+  .gallery-item:hover .gallery-overlay { opacity: 1; }
+  .gallery-label {
+    position: absolute; bottom: 1rem; left: 1rem;
+    font-family: 'Rajdhani', sans-serif; font-size: 0.7rem;
+    letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold);
+  }
+
+  /* ── CONTACT ── */
+  .contact-form { display: flex; flex-direction: column; gap: 1rem; }
+  .form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+  .form-label {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.65rem; letter-spacing: 0.3em;
+    text-transform: uppercase; color: var(--text-secondary);
+  }
+  .form-input, .form-textarea {
+    background: var(--glass); border: 1px solid var(--glass-border);
+    color: var(--text-primary); padding: 0.9rem 1.2rem;
+    font-family: 'Montserrat', sans-serif; font-size: 0.85rem;
+    transition: border-color 0.3s ease; outline: none;
+  }
+  .form-input:focus, .form-textarea:focus { border-color: var(--gold); }
+  .form-textarea { resize: vertical; min-height: 130px; }
+  .form-input::placeholder, .form-textarea::placeholder { color: var(--text-muted); }
+
+  /* ── CONTACT INFO ── */
+  .contact-item {
+    display: flex; align-items: flex-start; gap: 1.2rem;
+    padding: 1.5rem; border: 1px solid var(--glass-border);
+    background: var(--glass); margin-bottom: 1rem;
+    transition: border-color 0.3s ease;
+  }
+  .contact-item:hover { border-color: rgba(201,168,76,0.4); }
+  .contact-icon { color: var(--gold); font-size: 1.2rem; margin-top: 0.1rem; }
+  .contact-label {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.65rem; letter-spacing: 0.3em;
+    text-transform: uppercase; color: var(--text-secondary);
+  }
+  .contact-value { font-size: 0.9rem; color: var(--text-primary); margin-top: 0.2rem; }
+  .contact-value a { color: var(--text-primary); text-decoration: none; }
+  .contact-value a:hover { color: var(--gold); }
+
+  /* ── TESTIMONIALS ── */
+  .testi-card {
+    background: var(--glass); border: 1px solid var(--glass-border);
+    padding: 2.5rem; position: relative;
+  }
+  .testi-card::before {
+    content: '"';
+    font-family: 'Cormorant Garamond', serif; font-size: 6rem;
+    color: rgba(201,168,76,0.12); position: absolute;
+    top: 0.5rem; left: 1.5rem; line-height: 1;
+  }
+  .testi-text { font-size: 0.9rem; line-height: 1.9; color: var(--text-secondary); font-style: italic; position: relative; z-index: 1; }
+  .testi-author { margin-top: 1.5rem; display: flex; align-items: center; gap: 1rem; }
+  .testi-avatar {
+    width: 44px; height: 44px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold-dim), var(--gold));
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Cormorant Garamond', serif; font-size: 1.2rem;
+    color: var(--black); font-weight: 600;
+  }
+  .testi-name { font-family: 'Rajdhani', sans-serif; font-size: 0.85rem; letter-spacing: 0.1em; color: var(--gold); }
+  .testi-role { font-size: 0.75rem; color: var(--text-muted); margin-top: 0.1rem; }
+
+  /* ── EXPORT ── */
+  .export-flag {
+    width: 100%; padding: 2rem; border: 1px solid var(--glass-border);
+    background: var(--glass); text-align: center;
+    transition: all 0.3s ease;
+  }
+  .export-flag:hover { border-color: rgba(201,168,76,0.4); transform: translateY(-5px); }
+  .export-flag .flag-emoji { font-size: 2.5rem; margin-bottom: 0.8rem; display: block; }
+  .export-flag .flag-country {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem; color: var(--text-primary);
+  }
+  .export-flag .flag-role { font-size: 0.75rem; color: var(--text-secondary); margin-top: 0.3rem; letter-spacing: 0.1em; }
+
+  /* ── FAQ ── */
+  .faq-item { border-bottom: 1px solid var(--glass-border); }
+  .faq-q {
+    padding: 1.5rem 0; cursor: pointer;
+    display: flex; align-items: center; justify-content: space-between;
+    font-family: 'Rajdhani', sans-serif; font-size: 1rem;
+    letter-spacing: 0.05em; color: var(--text-primary);
+    transition: color 0.3s ease;
+  }
+  .faq-q:hover { color: var(--gold); }
+  .faq-arrow { color: var(--gold); font-size: 1.2rem; transition: transform 0.3s ease; }
+  .faq-q.open .faq-arrow { transform: rotate(45deg); }
+  .faq-a {
+    max-height: 0; overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.3s ease;
+    font-size: 0.875rem; line-height: 1.9; color: var(--text-secondary);
+  }
+  .faq-a.open { max-height: 300px; padding-bottom: 1.5rem; }
+
+  /* ── TRUST BADGES ── */
+  .badge-row {
+    display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem;
+  }
+  .trust-badge {
+    display: flex; align-items: center; gap: 0.6rem;
+    padding: 0.6rem 1.2rem;
+    border: 1px solid var(--glass-border); background: var(--glass);
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--text-secondary);
+  }
+  .trust-badge .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+
+  /* ── MAP PLACEHOLDER ── */
+  .map-placeholder {
+    width: 100%; height: 300px;
+    background: var(--charcoal-mid);
+    border: 1px solid var(--glass-border);
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    color: var(--text-muted); gap: 0.5rem;
+    position: relative; overflow: hidden;
+  }
+  .map-placeholder::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: 
+      linear-gradient(rgba(201,168,76,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201,168,76,0.03) 1px, transparent 1px);
+    background-size: 30px 30px;
+  }
+
+  /* ── INVESTOR CTA ── */
+  .investor-cta {
+    background: linear-gradient(135deg, rgba(201,168,76,0.08), rgba(201,168,76,0.02));
+    border: 1px solid var(--glass-border);
+    padding: 4rem; text-align: center;
+    position: relative; overflow: hidden;
+  }
+  .investor-cta::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #030303; border-top: 1px solid var(--glass-border);
+    padding: 4rem 4vw 2rem;
+  }
+  .footer-inner { max-width: 1200px; margin: 0 auto; }
+  .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
+  .footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem; color: var(--gold); letter-spacing: 0.1em;
+  }
+  .footer-logo span { font-weight: 300; color: var(--text-secondary); font-size: 1.4rem; }
+  .footer-tagline { font-size: 0.8rem; line-height: 1.8; color: var(--text-muted); margin-top: 0.8rem; max-width: 240px; }
+  .footer-col-title {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.65rem; letter-spacing: 0.4em;
+    text-transform: uppercase; color: var(--gold);
+    margin-bottom: 1.2rem;
+  }
+  .footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.7rem; }
+  .footer-links a {
+    font-size: 0.8rem; color: var(--text-muted); text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-bottom {
+    border-top: 1px solid rgba(201,168,76,0.1);
+    padding-top: 2rem;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 0.75rem; color: var(--text-muted);
+  }
+  .footer-gold-accent {
+    width: 40px; height: 1px; background: var(--gold); margin: 1rem 0;
+  }
+
+  /* ── FLOATING WHATSAPP ── */
+  .whatsapp-fab {
+    position: fixed; bottom: 2rem; right: 2rem; z-index: 500;
+    width: 56px; height: 56px; border-radius: 50%;
+    background: #25D366; display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 4px 30px rgba(37,211,102,0.4);
+    text-decoration: none; transition: transform 0.3s ease;
+    animation: waPulse 2s ease-in-out infinite;
+  }
+  .whatsapp-fab:hover { transform: scale(1.1); }
+  @keyframes waPulse {
+    0%,100%{ box-shadow: 0 4px 30px rgba(37,211,102,0.4); }
+    50%{ box-shadow: 0 4px 50px rgba(37,211,102,0.6); }
+  }
+
+  /* ── SCROLL REVEAL ── */
+  .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.2s; }
+  .reveal-delay-3 { transition-delay: 0.3s; }
+  .reveal-delay-4 { transition-delay: 0.4s; }
+
+  /* ── OPERATIONS FEATURES ── */
+  .ops-feature {
+    display: flex; gap: 1.5rem; padding: 1.5rem 0;
+    border-bottom: 1px solid rgba(201,168,76,0.08);
+  }
+  .ops-icon-wrap {
+    width: 48px; height: 48px; border: 1px solid var(--glass-border);
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0; color: var(--gold);
+  }
+  .ops-title { font-family: 'Rajdhani', sans-serif; font-size: 1rem; letter-spacing: 0.1em; color: var(--text-primary); }
+  .ops-text { font-size: 0.82rem; line-height: 1.8; color: var(--text-secondary); margin-top: 0.3rem; }
+
+  /* ── SECTION BACKGROUNDS ── */
+  .bg-charcoal { background: var(--charcoal); }
+  .bg-mid { background: var(--charcoal-mid); }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .nav-links, .nav-cta { display: none; }
+    .hamburger { display: flex; }
+    .grid-3 { grid-template-columns: 1fr; }
+    .grid-2 { grid-template-columns: 1fr; }
+    .grid-4 { grid-template-columns: repeat(2, 1fr); }
+    .stats-bar { grid-template-columns: repeat(2, 1fr); }
+    .gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
+    .gallery-item:first-child { grid-column: span 2; }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .timeline::before { left: 30px; }
+    .timeline-item { grid-template-columns: 60px 1fr; gap: 1rem; }
+    .timeline-item:nth-child(even) .timeline-content-left { order: unset; text-align: left; }
+    .timeline-item:nth-child(even) .timeline-content-right { order: unset; text-align: left; }
+    .timeline-content-right { display: none; }
+    .investor-cta { padding: 2.5rem; }
+    .footer-bottom { flex-direction: column; gap: 0.5rem; text-align: center; }
+  }
+  @media (max-width: 600px) {
+    .stats-bar { grid-template-columns: repeat(2, 1fr); }
+    .grid-4 { grid-template-columns: 1fr 1fr; }
+    .gallery-grid { grid-template-columns: 1fr; }
+    .gallery-item:first-child { grid-column: span 1; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .hero-btns { flex-direction: column; align-items: center; }
+  }
+
+  /* ── SVG ICONS ── */
+  .icon { display: inline-flex; align-items: center; justify-content: center; }
+</style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-logo">NURMO</div>
+  <div class="loader-line"></div>
+  <div class="loader-sub">Mining Ltd · Est. Kenya</div>
+</div>
+
+<!-- PARTICLES -->
+<div id="particles"></div>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/254717182569" target="_blank" class="whatsapp-fab" aria-label="WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a class="nav-logo" href="#" onclick="showPage('home')">NURMO<span> Mining</span></a>
+  <ul class="nav-links">
+    <li><a href="#" onclick="showPage('home')">Home</a></li>
+    <li><a href="#" onclick="showPage('about')">About</a></li>
+    <li><a href="#" onclick="showPage('services')">Services</a></li>
+    <li><a href="#" onclick="showPage('operations')">Operations</a></li>
+    <li><a href="#" onclick="showPage('export')">Export</a></li>
+    <li><a href="#" onclick="showPage('gallery')">Gallery</a></li>
+    <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+  </ul>
+  <a href="#" class="nav-cta" onclick="showPage('contact')">Inquire Now</a>
+  <div class="hamburger" id="hamburger" onclick="toggleMobile()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="toggleMobile()">✕</button>
+  <a href="#" onclick="showPage('home');toggleMobile()">Home</a>
+  <a href="#" onclick="showPage('about');toggleMobile()">About</a>
+  <a href="#" onclick="showPage('services');toggleMobile()">Services</a>
+  <a href="#" onclick="showPage('operations');toggleMobile()">Operations</a>
+  <a href="#" onclick="showPage('export');toggleMobile()">Export</a>
+  <a href="#" onclick="showPage('gallery');toggleMobile()">Gallery</a>
+  <a href="#" onclick="showPage('contact');toggleMobile()">Contact</a>
+</div>
+
+<!-- ═══════════════════ HOME PAGE ═══════════════════ -->
+<div id="page-home" class="page active">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Kenya · East Africa · Since 2015</div>
+      <h1 class="hero-title">Trusted African<br><span class="gold-text">Gold Mining</span> &amp; Export Excellence</h1>
+      <div class="hero-divider"></div>
+      <p class="hero-sub">Premium 23-Karat Gold with 99% Purity — Mined, Refined & Exported to Dubai, UAE and International Markets Worldwide</p>
+      <div class="hero-btns">
+        <a href="#" class="btn-primary" onclick="showPage('contact')"><span>Request Partnership</span></a>
+        <a href="#" class="btn-outline" onclick="showPage('services')">Our Services</a>
+        <a href="https://wa.me/254717182569" target="_blank" class="btn-whatsapp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp Inquiry
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <div class="stats-bar" id="stats-bar">
+    <div class="stat-item">
+      <div class="stat-num" data-target="20">0</div>
+      <div class="stat-label">kg Monthly Production</div>
+      <div class="stat-divider"></div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">99<span style="font-size:1.5rem">%</span></div>
+      <div class="stat-label">Gold Purity Grade</div>
+      <div class="stat-divider"></div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">23<span style="font-size:1.5rem">K</span></div>
+      <div class="stat-label">Karat Classification</div>
+      <div class="stat-divider"></div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num" data-target="15">0</div>
+      <div class="stat-label">Export Destinations</div>
+      <div class="stat-divider"></div>
+    </div>
+  </div>
+
+  <!-- WHY NURMO -->
+  <section class="bg-charcoal">
+    <div class="section-inner">
+      <div class="reveal">
+        <div class="section-tag">Why Choose Us</div>
+        <h2 class="section-title">Africa's Most Trusted<br><em>Gold Export Partner</em></h2>
+        <div class="gold-line"></div>
+        <p class="section-desc">Nurmo Mining Ltd combines advanced extraction technology with international compliance standards, delivering premium-grade gold to buyers, investors, and sovereign partners across the globe.</p>
+        <div class="badge-row">
+          <div class="trust-badge"><span class="dot"></span> International Compliance</div>
+          <div class="trust-badge"><span class="dot"></span> Certified 99% Purity</div>
+          <div class="trust-badge"><span class="dot"></span> Secure Transactions</div>
+          <div class="trust-badge"><span class="dot"></span> Direct Export to Dubai</div>
+        </div>
+      </div>
+      <div class="grid-3" style="margin-top:4rem">
+        <div class="glass-card reveal reveal-delay-1">
+          <div class="card-icon">
+            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <div class="card-title">Verified Purity</div>
+          <div class="card-text">Every gold consignment undergoes rigorous laboratory testing, assay certification, and independent third-party verification before export clearance.</div>
+        </div>
+        <div class="glass-card reveal reveal-delay-2">
+          <div class="card-icon">
+            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/></svg>
+          </div>
+          <div class="card-title">Reliable Supply</div>
+          <div class="card-text">Consistent 20kg monthly production capacity ensures our international partners receive reliable, on-schedule gold shipments every month without exception.</div>
+        </div>
+        <div class="glass-card reveal reveal-delay-3">
+          <div class="card-icon">
+            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418"/></svg>
+          </div>
+          <div class="card-title">Global Reach</div>
+          <div class="card-text">Direct export partnerships with Dubai's leading gold refineries, international commodity traders, and sovereign wealth institutions across 15+ countries.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWCASE -->
+  <section>
+    <div class="section-inner">
+      <div class="grid-2">
+        <div class="about-img reveal">
+          <img src="https://images.unsplash.com/photo-1610375461246-83df859d849d?w=800&q=80" alt="Gold mining operations Kenya" loading="lazy"/>
+          <div class="about-img-label">Kenyan Mining Operations</div>
+        </div>
+        <div class="reveal reveal-delay-2">
+          <div class="section-tag">Our Process</div>
+          <h2 class="section-title">Advanced Mining<br><em>Technology</em></h2>
+          <div class="gold-line"></div>
+          <p class="section-desc">Our extraction facilities employ state-of-the-art mining equipment, precision assay laboratories, and automated refining systems to deliver consistently pure 23-karat gold.</p>
+          <div style="margin-top:2rem">
+            <div class="ops-feature">
+              <div class="ops-icon-wrap">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 004.486-6.336l-3.276 3.277a3.004 3.004 0 01-2.25-2.25l3.276-3.276a4.5 4.5 0 00-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437l1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008z"/></svg>
+              </div>
+              <div>
+                <div class="ops-title">Precision Extraction Systems</div>
+                <div class="ops-text">Advanced hydro-mechanical and electrochemical extraction methods ensuring maximum yield with minimum environmental disruption.</div>
+              </div>
+            </div>
+            <div class="ops-feature">
+              <div class="ops-icon-wrap">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23-.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5"/></svg>
+              </div>
+              <div>
+                <div class="ops-title">In-House Assay Laboratory</div>
+                <div class="ops-text">ISO-calibrated laboratory equipment enabling real-time purity analysis, metallurgical testing, and international-grade certification.</div>
+              </div>
+            </div>
+            <div class="ops-feature">
+              <div class="ops-icon-wrap">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"/></svg>
+              </div>
+              <div>
+                <div class="ops-title">Secure Chain of Custody</div>
+                <div class="ops-text">End-to-end secure handling from mine to international port, with GPS-tracked armored logistics and documented chain of custody protocols.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="bg-charcoal">
+    <div class="section-inner">
+      <div class="reveal" style="text-align:center;margin-bottom:3rem">
+        <div class="section-tag" style="justify-content:center">
+          <span>Client Testimonials</span>
+        </div>
+        <h2 class="section-title">What International Partners<br><em>Say About Us</em></h2>
+      </div>
+      <div class="grid-3">
+        <div class="testi-card reveal reveal-delay-1">
+          <p class="testi-text">Nurmo Mining has been our most reliable African gold supplier for three consecutive years. Their 99% purity consistency and on-time delivery record is unmatched in the region.</p>
+          <div class="testi-author">
+            <div class="testi-avatar">A</div>
+            <div>
+              <div class="testi-name">Ahmed Al-Rashidi</div>
+              <div class="testi-role">Senior Procurement Director, Dubai Gold Souk</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal reveal-delay-2">
+          <p class="testi-text">Working with Nurmo Mining feels like working with a Swiss precision company. Their documentation, compliance standards, and communication are at a truly international level.</p>
+          <div class="testi-author">
+            <div class="testi-avatar">M</div>
+            <div>
+              <div class="testi-name">Marcus Hoffmann</div>
+              <div class="testi-role">Commodities Trader, Frankfurt Exchange</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal reveal-delay-3">
+          <p class="testi-text">Their refinery output quality and export handling is exceptional. We've integrated Nurmo's supply into our quarterly procurement and have never had a quality rejection.</p>
+          <div class="testi-author">
+            <div class="testi-avatar">K</div>
+            <div>
+              <div class="testi-name">Kavya Mehta</div>
+              <div class="testi-role">Head of Precious Metals, Mumbai Trading House</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INVESTOR CTA -->
+  <section>
+    <div class="section-inner">
+      <div class="investor-cta reveal">
+        <div class="section-tag" style="justify-content:center">Investment Opportunity</div>
+        <h2 class="section-title" style="text-align:center;margin-top:1rem">Partner With Kenya's<br><em>Premier Gold Mining Enterprise</em></h2>
+        <p class="section-desc" style="text-align:center;margin:1.5rem auto">Whether you're a gold importer, institutional investor, sovereign fund, or trading house — Nurmo Mining offers exclusive partnership programs designed for serious international stakeholders.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin-top:2rem">
+          <a href="#" class="btn-primary" onclick="showPage('contact')"><span>Become a Partner</span></a>
+          <a href="#" class="btn-outline" onclick="showPage('export')">Export Information</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="bg-mid">
+    <div class="section-inner">
+      <div class="grid-2" style="gap:5rem">
+        <div class="reveal">
+          <div class="section-tag">FAQ</div>
+          <h2 class="section-title">Frequently Asked<br><em>Questions</em></h2>
+          <div class="gold-line"></div>
+          <p class="section-desc">We answer the most common questions from international buyers, investors, and gold importers considering a business relationship with Nurmo Mining Ltd.</p>
+        </div>
+        <div class="reveal reveal-delay-2">
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">What is the minimum order quantity for gold export? <span class="faq-arrow">+</span></div>
+            <div class="faq-a">Our minimum export order is 1kg of 23K gold per shipment. For established partners, we offer flexible arrangements based on mutually agreed procurement schedules and volume commitments.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">Do you provide assay certificates? <span class="faq-arrow">+</span></div>
+            <div class="faq-a">Yes. Every gold consignment from Nurmo Mining is accompanied by a fully certified assay report from our in-house laboratory, independently verified by accredited third-party assayers before export.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">Which countries do you currently export to? <span class="faq-arrow">+</span></div>
+            <div class="faq-a">Our primary export destination is Dubai, UAE. We also export to buyers across Europe, South Asia, Southeast Asia, and other major gold-importing markets. We are actively expanding our international partnership network.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">How are transactions secured? <span class="faq-arrow">+</span></div>
+            <div class="faq-a">Transactions are conducted through international banking channels using Letters of Credit (LC), SWIFT transfers, and established escrow arrangements. We comply with all AML and international trade finance regulations.</div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">Is Nurmo Mining Ltd regulated and compliant? <span class="faq-arrow">+</span></div>
+            <div class="faq-a">Nurmo Mining Ltd operates under full compliance with Kenya's Mining Act, the Capital Markets Authority regulations, international export laws, and LBMA ethical sourcing standards.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+<!-- END HOME PAGE -->
+
+
+<!-- ═══════════════════ ABOUT PAGE ═══════════════════ -->
+<div id="page-about" class="page">
+  <section style="padding-top:7rem;background:linear-gradient(to bottom,#0d0d0d,var(--black))">
+    <div class="section-inner">
+      <div class="reveal">
+        <div class="section-tag">Our Story</div>
+        <h1 class="section-title">Built on Integrity,<br><em>Driven by Gold</em></h1>
+        <div class="gold-line"></div>
+      </div>
+      <div class="grid-2" style="margin-top:3rem">
+        <div class="about-img reveal">
+          <img src="https://images.unsplash.com/photo-1586769852044-692d6e3703f0?w=800&q=80" alt="Nurmo Mining operations" loading="lazy"/>
+          <div class="about-img-label">Our Mining Headquarters — Kenya</div>
+        </div>
+        <div class="reveal reveal-delay-2">
+          <h2 class="section-title" style="font-size:1.8rem">A Legacy of Precision &amp; Excellence</h2>
+          <p class="section-desc">Founded in the heart of Kenya's mineral-rich highlands, Nurmo Mining Ltd was established with a singular vision: to become Africa's most trusted and technologically advanced gold mining and export company.</p>
+          <p class="section-desc" style="margin-top:1rem">From our earliest operations, we invested in international-grade infrastructure, certified personnel, and ethical mining practices — positioning ourselves not merely as African miners, but as genuine global commodity partners.</p>
+          <p class="section-desc" style="margin-top:1rem">Today, Nurmo Mining Ltd produces 20 kilograms of 23-karat, 99% pure gold every month, exported seamlessly to premium markets including Dubai, UAE, and international buyers across multiple continents.</p>
+          <div class="badge-row" style="margin-top:1.5rem">
+            <div class="trust-badge"><span class="dot"></span> Est. Kenya</div>
+            <div class="trust-badge"><span class="dot"></span> International Standards</div>
+            <div class="trust-badge"><span class="dot"></span> Ethical Sourcing</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION VISION -->
+  <section class="bg-charcoal">
+    <div class="section-inner">
+      <div class="grid-3">
+        <div class="glass-card reveal reveal-delay-1">
+          <div class="card-icon"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div>
+          <div class="card-title">Our Vision</div>
+          <div class="card-text">To be recognized as Africa's premier gold mining enterprise — a benchmark of quality, transparency, and operational excellence for the entire continent's precious metals industry.</div>
+        </div>
+        <div class="glass-card reveal reveal-delay-2">
+          <div class="card-icon"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"/></svg></div>
+          <div class="card-title">Our Mission</div>
+          <div class="card-text">To extract, refine, and deliver 23-karat gold of 99% purity to international markets with unwavering reliability, full regulatory compliance, and uncompromising ethical standards.</div>
+        </div>
+        <div class="glass-card reveal reveal-delay-3">
+          <div class="card-icon"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18v-5.25m0 0a6.01 6.01 0 001.5-.189m-1.5.189a6.01 6.01 0 01-1.5-.189m3.75 7.478a12.06 12.06 0 01-4.5 0m3.75 2.383a14.406 14.406 0 01-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 10-7.517 0c.85.493 1.509 1.333 1.509 2.316V18"/></svg></div>
+          <div class="card-title">Our Values</div>
+          <div class="card-text">Integrity in every transaction. Precision in every assay. Responsibility in every environmental decision. We build lasting partnerships built on transparency and performance.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY TRUST US -->
+  <section>
+    <div class="section-inner">
+      <div class="reveal" style="text-align:center;max-width:700px;margin:0 auto 3rem">
+        <div class="section-tag" style="justify-content:center">Trust &amp; Credibility</div>
+        <h2 class="section-title">Why International Clients<br><em>Trust Nurmo Mining</em></h2>
+      </div>
+      <div class="grid-4 reveal">
+        <div class="glass-card" style="text-align:center;padding:2rem">
+          <div style="font-family:'Cormorant Garamond',serif;font-size:2.5rem;color:var(--gold)">99%</div>
+          <div class="card-title" style="font-size:1rem;margin-top:0.5rem">Purity Guaranteed</div>
+          <div class="card-text" style="font-size:0.8rem">Laboratory certified on every batch</div>
+        </div>
+        <div class="glass-card" style="text-align:center;padding:2rem">
+          <div style="font-family:'Cormorant Garamond',serif;font-size:2.5rem;color:var(--gold)">20kg</div>
+          <div class="card-title" style="font-size:1rem;margin-top:0.5rem">Monthly Output</div>
+          <div class="card-text" style="font-size:0.8rem">Consistent, reliable production</div>
+        </div>
+        <div class="glass-card" style="text-align:center;padding:2rem">
+          <div style="font-family:'Cormorant Garamond',serif;font-size:2.5rem;color:var(--gold)">23K</div>
+          <div class="card-title" style="font-size:1rem;margin-top:0.5rem">Karat Grade</div>
+          <div class="card-text" style="font-size:0.8rem">Premium international standard</div>
+        </div>
+        <div class="glass-card" style="text-align:center;padding:2rem">
+          <div style="font-family:'Cormorant Garamond',serif;font-size:2.5rem;color:var(--gold)">15+</div>
+          <div class="card-title" style="font-size:1rem;margin-top:0.5rem">Global Markets</div>
+          <div class="card-text" style="font-size:0.8rem">International buyer network</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<!-- ═══════════════════ SERVICES PAGE ═══════════════════ -->
+<div id="page-services" class="page">
+  <section style="padding-top:7rem;background:linear-gradient(to bottom,#0d0d0d,var(--black))">
+    <div class="section-inner">
+      <div class="reveal" style="text-align:center;max-width:700px;margin:0 auto">
+        <div class="section-tag" style="justify-content:center">What We Offer</div>
+        <h1 class="section-title">Comprehensive Gold Mining<br><em>Services &amp; Partnerships</em></h1>
+        <div class="gold-line" style="margin:2rem auto"></div>
+        <p class="section-desc" style="margin:0 auto">From raw extraction to international delivery, Nurmo Mining Ltd offers an end-to-end gold supply chain solution built for serious international buyers and investors.</p>
+      </div>
+
+      <div class="grid-3" style="margin-top:4rem">
+        <div class="glass-card reveal reveal-delay-1">
+          <div class="service-num">01</div>
+          <div class="card-icon">
+            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 004.486-6.336l-3.276 3.277a3.004 3.004 0 01-2.25-2.25l3.276-3.276a4.5 4.5 0 00-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437l1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008z"/></svg>
+          </div>
+          <div class="card-title">Gold Mining</div>
+          <div class="card-text">Advanced underground and open-pit extraction operations utilizing modern hydraulic and mechanical systems across Kenya's mineral-rich geological zones.</div>
+        </div>
+        <div class="glass-card reveal reveal-delay-2">
+          <div class="service-num">02</div>
+          <div class="card-icon">
+            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23-.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5"/></svg>
+          </div>
+          <div class="card-title">Gold Refining</div>
+          <div class="card-text">On-site refinery using advanced smelting and chemical purification processes to achieve our certified 23K, 99% purity standard before packaging for export.</div>
+        </div>
+        <div class="glass-card reveal reveal-delay-3">
+          <div class="service-num">03</div>
+          <div class="card-icon">
+            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418"/></svg>
+          </div>
+          <div class="card-title">International Export</div>
+          <div class="card-text">Fully managed export operations to Dubai UAE and global markets, including customs clearance, documentation preparation, and international freight coordination.</div>
+        </div>
+        <div class="glass-card reveal reveal-delay-1">
+          <div class="service-num">04</div>
+          <div class="card-icon">
+            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12"/></svg>
+          </div>
+          <div class="card-title">Secure Logistics</div>
+          <div class="card-text">GPS-tracked armored transport, bonded warehousing, and international air cargo partnerships ensuring your gold reaches its destination safely and on schedule.</div>
+        </div>
+        <div class="glass-card reveal reveal-delay-2">
+          <div class="service-num">05</div>
+          <div class="card-icon">
+            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <div class="card-title">Purity Testing</div>
+          <div class="card-text">Independent third-party assay verification using fire assay and X-ray fluorescence (XRF) spectrometry, with full documentation provided to buyers before shipment.</div>
+        </div>
+        <div class="glass-card reveal reveal-delay-3">
+          <div class="service-num">06</div>
+          <div class="card-icon">
+            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"/></svg>
+          </div>
+          <div class="card-title">Investor Partnerships</div>
+          <div class="card-text">Strategic investment partnerships offering institutional buyers and sovereign funds direct equity access to our mining operations and future production capacity.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<!-- ═══════════════════ OPERATIONS PAGE ═══════════════════ -->
+<div id="page-operations" class="page">
+  <section style="padding-top:7rem">
+    <div class="section-inner">
+      <div class="reveal">
+        <div class="section-tag">Technology &amp; Operations</div>
+        <h1 class="section-title">Advanced Mining Systems<br><em>Built for Excellence</em></h1>
+        <div class="gold-line"></div>
+        <p class="section-desc">Nurmo Mining operates Kenya's most technologically advanced artisanal-to-industrial gold mining infrastructure — combining precision engineering with rigorous environmental and safety standards.</p>
+      </div>
+
+      <!-- OPERATIONS TIMELINE -->
+      <div style="margin-top:5rem">
+        <div class="section-tag reveal" style="justify-content:center;margin-bottom:3rem">Mining Process</div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-content-left reveal">
+              <div class="timeline-title">Geological Survey</div>
+              <div class="timeline-text">Advanced geophysical mapping, core sampling, and mineral assay analysis to identify optimal extraction zones with maximum gold concentration.</div>
+            </div>
+            <div class="timeline-dot">1</div>
+            <div class="timeline-content-right"></div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content-left"></div>
+            <div class="timeline-dot">2</div>
+            <div class="timeline-content-right reveal">
+              <div class="timeline-title">Extraction Operations</div>
+              <div class="timeline-text">Precision mechanical and hydraulic extraction using modern equipment, ensuring maximum yield while adhering to strict environmental protection protocols.</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content-left reveal">
+              <div class="timeline-title">Ore Processing</div>
+              <div class="timeline-text">Multi-stage crushing, milling, and gravity concentration followed by chemical leaching processes to separate gold from host rock material.</div>
+            </div>
+            <div class="timeline-dot">3</div>
+            <div class="timeline-content-right"></div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content-left"></div>
+            <div class="timeline-dot">4</div>
+            <div class="timeline-content-right reveal">
+              <div class="timeline-title">Gold Refining</div>
+              <div class="timeline-text">High-temperature smelting followed by advanced chemical purification achieving our guaranteed 99% purity 23K gold standard.</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content-left reveal">
+              <div class="timeline-title">Assay &amp; Certification</div>
+              <div class="timeline-text">Rigorous laboratory testing using fire assay and XRF spectrometry, with independent certification documents prepared for international compliance.</div>
+            </div>
+            <div class="timeline-dot">5</div>
+            <div class="timeline-content-right"></div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content-left"></div>
+            <div class="timeline-dot">6</div>
+            <div class="timeline-content-right reveal">
+              <div class="timeline-title">Secure Export</div>
+              <div class="timeline-text">Armored secure packaging, full export documentation, customs clearance, and direct international freight dispatch to buyer destinations worldwide.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TECH FEATURES -->
+      <div class="bg-charcoal" style="padding:3rem;margin-top:4rem">
+        <div class="grid-2" style="gap:4rem">
+          <div class="reveal">
+            <div class="section-tag">Safety &amp; Environment</div>
+            <h2 class="section-title" style="font-size:2rem">Responsible<br><em>Operations</em></h2>
+            <p class="section-desc">Our mining operations fully comply with Kenya's Environmental Management and Coordination Act, the Mining Act, and international environmental best practices.</p>
+            <div style="margin-top:2rem">
+              <div class="ops-feature"><div class="ops-icon-wrap">✓</div><div><div class="ops-title">Water Recycling Systems</div><div class="ops-text">90%+ water recirculation in ore processing to minimize environmental impact.</div></div></div>
+              <div class="ops-feature"><div class="ops-icon-wrap">✓</div><div><div class="ops-title">Land Rehabilitation</div><div class="ops-text">Active restoration programs for all mining sites upon completion of extraction.</div></div></div>
+              <div class="ops-feature"><div class="ops-icon-wrap">✓</div><div><div class="ops-title">Workforce Safety</div><div class="ops-text">Full PPE compliance, daily safety briefings, and zero-tolerance accident prevention protocols.</div></div></div>
+            </div>
+          </div>
+          <div class="about-img reveal reveal-delay-2" style="height:400px">
+            <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=800&q=80" alt="Advanced mining equipment" loading="lazy"/>
+            <div class="about-img-label">Advanced Extraction Equipment</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<!-- ═══════════════════ EXPORT PAGE ═══════════════════ -->
+<div id="page-export" class="page">
+  <section style="padding-top:7rem">
+    <div class="section-inner">
+      <div class="reveal" style="text-align:center;max-width:750px;margin:0 auto 4rem">
+        <div class="section-tag" style="justify-content:center">International Trade</div>
+        <h1 class="section-title">Global Gold Export<br><em>Operations</em></h1>
+        <div class="gold-line" style="margin:2rem auto"></div>
+        <p class="section-desc" style="margin:0 auto">Nurmo Mining Ltd operates a fully compliant, professionally managed international gold export platform — connecting Kenya's premium gold reserves with the world's most important precious metals markets.</p>
+      </div>
+
+      <!-- PRIMARY EXPORT DESTINATION -->
+      <div class="investor-cta reveal" style="margin-bottom:3rem">
+        <div style="display:flex;align-items:center;gap:2rem;flex-wrap:wrap;justify-content:center">
+          <div style="font-size:4rem">🇦🇪</div>
+          <div style="text-align:left">
+            <div class="section-tag">Primary Export Destination</div>
+            <h2 class="section-title" style="font-size:2.5rem">Dubai, United Arab Emirates</h2>
+            <p class="section-desc" style="margin-top:0.5rem">Dubai is the world's premier gold trading hub. Our direct partnerships with Dubai's leading refineries and gold souk traders ensure seamless, premium pricing for every consignment.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- EXPORT MARKETS -->
+      <div class="reveal" style="margin-bottom:1rem">
+        <div class="section-tag">International Markets</div>
+        <h2 class="section-title" style="font-size:2rem">Our Global <em>Buyer Network</em></h2>
+      </div>
+      <div class="grid-4 reveal reveal-delay-1" style="margin-bottom:4rem">
+        <div class="export-flag"><span class="flag-emoji">🇦🇪</span><div class="flag-country">Dubai, UAE</div><div class="flag-role">Primary Export Hub</div></div>
+        <div class="export-flag"><span class="flag-emoji">🇮🇳</span><div class="flag-country">India</div><div class="flag-role">Jewellery Market</div></div>
+        <div class="export-flag"><span class="flag-emoji">🇨🇳</span><div class="flag-country">China</div><div class="flag-role">Investment Gold</div></div>
+        <div class="export-flag"><span class="flag-emoji">🇩🇪</span><div class="flag-country">Germany</div><div class="flag-role">Commodity Trading</div></div>
+        <div class="export-flag"><span class="flag-emoji">🇬🇧</span><div class="flag-country">United Kingdom</div><div class="flag-role">LBMA Exchange</div></div>
+        <div class="export-flag"><span class="flag-emoji">🇯🇵</span><div class="flag-country">Japan</div><div class="flag-role">Institutional Buyers</div></div>
+        <div class="export-flag"><span class="flag-emoji">🇸🇬</span><div class="flag-country">Singapore</div><div class="flag-role">Regional Hub</div></div>
+        <div class="export-flag"><span class="flag-emoji">🇨🇭</span><div class="flag-country">Switzerland</div><div class="flag-role">Refineries</div></div>
+      </div>
+
+      <!-- EXPORT FEATURES -->
+      <div class="grid-3 reveal">
+        <div class="glass-card">
+          <div class="card-icon"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/></svg></div>
+          <div class="card-title">Export Documentation</div>
+          <div class="card-text">Complete export documentation package: assay certificates, certificates of origin, mineral export permits, commercial invoices, and packing lists prepared to international standards.</div>
+        </div>
+        <div class="glass-card">
+          <div class="card-icon"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"/></svg></div>
+          <div class="card-title">Secure Transactions</div>
+          <div class="card-text">International trade settlements via LC (Letter of Credit), SWIFT wire transfers, and regulated escrow services. Full AML compliance and transparent transaction reporting.</div>
+        </div>
+        <div class="glass-card">
+          <div class="card-icon"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg></div>
+          <div class="card-title">Compliance Standards</div>
+          <div class="card-text">Full compliance with OECD Due Diligence Guidance, LBMA Responsible Gold Guidance, Kenya Mining Act regulations, and international anti-money laundering frameworks.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<!-- ═══════════════════ GALLERY PAGE ═══════════════════ -->
+<div id="page-gallery" class="page">
+  <section style="padding-top:7rem">
+    <div class="section-inner">
+      <div class="reveal" style="text-align:center;margin-bottom:3rem">
+        <div class="section-tag" style="justify-content:center">Visual Showcase</div>
+        <h1 class="section-title">Operations<br><em>Gallery</em></h1>
+        <div class="gold-line" style="margin:2rem auto"></div>
+        <p class="section-desc" style="margin:0 auto;max-width:550px">A visual window into Nurmo Mining's world-class operations — from deep extraction to premium gold export.</p>
+      </div>
+
+      <div class="gallery-grid reveal">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1610375461246-83df859d849d?w=1000&q=80" alt="Mining operations" loading="lazy"/>
+          <div class="gallery-overlay"><div class="gallery-label">Active Mining Operations</div></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1569437061241-a848be43cc82?w=600&q=80" alt="Gold bars" loading="lazy"/>
+          <div class="gallery-overlay"><div class="gallery-label">Premium Gold Bars</div></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=600&q=80" alt="Refinery equipment" loading="lazy"/>
+          <div class="gallery-overlay"><div class="gallery-label">Refinery Equipment</div></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1578836537282-3171d77f8632?w=600&q=80" alt="Heavy machinery" loading="lazy"/>
+          <div class="gallery-overlay"><div class="gallery-label">Heavy Mining Machinery</div></div>
+        </div>
+        <div class="gallery-item" style="grid-column:span 2">
+          <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=1000&q=80" alt="Export operations" loading="lazy"/>
+          <div class="gallery-overlay"><div class="gallery-label">International Export Operations</div></div>
+        </div>
+      </div>
+
+      <div class="gallery-grid reveal" style="margin-top:1rem">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1586769852044-692d6e3703f0?w=600&q=80" alt="Professional team" loading="lazy"/>
+          <div class="gallery-overlay"><div class="gallery-label">Professional Workforce</div></div>
+        </div>
+        <div class="gallery-item" style="grid-column:span 2">
+          <img src="https://images.unsplash.com/photo-1573164713712-03790a178651?w=1000&q=80" alt="Modern mining technology" loading="lazy"/>
+          <div class="gallery-overlay"><div class="gallery-label">Modern Extraction Technology</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<!-- ═══════════════════ CONTACT PAGE ═══════════════════ -->
+<div id="page-contact" class="page">
+  <section style="padding-top:7rem">
+    <div class="section-inner">
+      <div class="reveal">
+        <div class="section-tag">Get In Touch</div>
+        <h1 class="section-title">Begin Your Partnership<br><em>With Nurmo Mining</em></h1>
+        <div class="gold-line"></div>
+        <p class="section-desc">Whether you are a gold importer, institutional investor, trading house, or commodity partner — our team responds to all serious international inquiries within 24 hours.</p>
+      </div>
+
+      <div class="grid-2" style="margin-top:4rem;gap:4rem">
+        <!-- FORM -->
+        <div class="reveal">
+          <div class="section-tag">Send an Inquiry</div>
+          <div class="contact-form">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+              <div class="form-group">
+                <label class="form-label">Full Name</label>
+                <input class="form-input" type="text" placeholder="Your full name"/>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Company</label>
+                <input class="form-input" type="text" placeholder="Company name"/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address</label>
+              <input class="form-input" type="email" placeholder="your@company.com"/>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Country</label>
+              <input class="form-input" type="text" placeholder="Your country"/>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Inquiry Type</label>
+              <select class="form-input" style="appearance:none;cursor:pointer">
+                <option value="" style="background:#111">Select inquiry type</option>
+                <option value="buy" style="background:#111">Gold Purchase / Import</option>
+                <option value="invest" style="background:#111">Investment Partnership</option>
+                <option value="trade" style="background:#111">Trading Partnership</option>
+                <option value="other" style="background:#111">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Message</label>
+              <textarea class="form-textarea" placeholder="Describe your requirements, quantities, and timeline..."></textarea>
+            </div>
+            <button class="btn-primary" style="width:100%;padding:1.2rem" onclick="alert('Thank you for your inquiry. We will respond within 24 hours.')"><span>Submit Inquiry</span></button>
+          </div>
+        </div>
+
+        <!-- CONTACT INFO -->
+        <div class="reveal reveal-delay-2">
+          <div class="section-tag">Direct Contact</div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+            </div>
+            <div>
+              <div class="contact-label">WhatsApp / Phone</div>
+              <div class="contact-value"><a href="https://wa.me/254717182569" target="_blank">+254 717 182 569</a></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+            </div>
+            <div>
+              <div class="contact-label">Email</div>
+              <div class="contact-value"><a href="mailto:nurmoenterprise@gmail.com">nurmoenterprise@gmail.com</a></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+            </div>
+            <div>
+              <div class="contact-label">Headquarters</div>
+              <div class="contact-value">Kenya, East Africa<br><span style="font-size:0.8rem;color:var(--text-muted)">Export operations via Nairobi International Airport</span></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div>
+              <div class="contact-label">Business Hours</div>
+              <div class="contact-value">Monday – Saturday: 8:00 AM – 6:00 PM EAT<br><span style="font-size:0.8rem;color:var(--text-muted)">International inquiries responded to within 24 hours</span></div>
+            </div>
+          </div>
+
+          <!-- WHATSAPP BUTTON -->
+          <a href="https://wa.me/254717182569" target="_blank" class="btn-whatsapp" style="width:100%;justify-content:center;margin-top:1rem;padding:1.2rem">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp Us Now
+          </a>
+
+          <!-- MAP PLACEHOLDER -->
+          <div class="map-placeholder" style="margin-top:1.5rem">
+            <svg width="32" height="32" fill="none" stroke="var(--gold)" stroke-width="1" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+            <div style="font-family:'Rajdhani',sans-serif;font-size:0.7rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--text-secondary);margin-top:0.5rem">Nurmo Mining Ltd — Kenya, East Africa</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">NURMO<span> Mining</span></div>
+        <div class="footer-gold-accent"></div>
+        <div class="footer-tagline">Kenya's premier gold mining and international export company. 23K · 99% Purity · 20kg Monthly · Exported Worldwide.</div>
+        <div style="margin-top:1.5rem;display:flex;gap:1rem">
+          <a href="https://wa.me/254717182569" target="_blank" style="width:36px;height:36px;border:1px solid var(--glass-border);display:flex;align-items:center;justify-content:center;color:var(--text-secondary);text-decoration:none;transition:all 0.3s" onmouseover="this.style.borderColor='var(--gold)';this.style.color='var(--gold)'" onmouseout="this.style.borderColor='var(--glass-border)';this.style.color='var(--text-secondary)'">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+          <a href="mailto:nurmoenterprise@gmail.com" style="width:36px;height:36px;border:1px solid var(--glass-border);display:flex;align-items:center;justify-content:center;color:var(--text-secondary);text-decoration:none;transition:all 0.3s" onmouseover="this.style.borderColor='var(--gold)';this.style.color='var(--gold)'" onmouseout="this.style.borderColor='var(--glass-border)';this.style.color='var(--text-secondary)'">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="#" onclick="showPage('home')">Home</a></li>
+          <li><a href="#" onclick="showPage('about')">About Us</a></li>
+          <li><a href="#" onclick="showPage('services')">Services</a></li>
+          <li><a href="#" onclick="showPage('operations')">Operations</a></li>
+          <li><a href="#" onclick="showPage('export')">Export</a></li>
+          <li><a href="#" onclick="showPage('gallery')">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="#">Gold Mining</a></li>
+          <li><a href="#">Gold Refining</a></li>
+          <li><a href="#">International Export</a></li>
+          <li><a href="#">Secure Logistics</a></li>
+          <li><a href="#">Purity Testing</a></li>
+          <li><a href="#">Investor Partnerships</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <ul class="footer-links">
+          <li><a href="https://wa.me/254717182569" target="_blank">+254 717 182 569</a></li>
+          <li><a href="mailto:nurmoenterprise@gmail.com">nurmoenterprise@gmail.com</a></li>
+          <li><a href="#">Kenya, East Africa</a></li>
+          <li><a href="#">Export: Dubai, UAE</a></li>
+        </ul>
+        <div style="margin-top:1.5rem">
+          <div class="trust-badge"><span class="dot"></span> Verified Exporter</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2025 Nurmo Mining Ltd. All Rights Reserved. Registered in Kenya.</div>
+      <div style="display:flex;gap:2rem">
+        <a href="#" style="color:var(--text-muted);text-decoration:none;font-size:0.75rem">Privacy Policy</a>
+        <a href="#" style="color:var(--text-muted);text-decoration:none;font-size:0.75rem">Terms of Trade</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ── LOADER ──
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      document.getElementById('loader').classList.add('hide');
+    }, 2500);
+  });
+
+  // ── PARTICLES ──
+  (function createParticles() {
+    const container = document.getElementById('particles');
+    for (let i = 0; i < 40; i++) {
+      const p = document.createElement('div');
+      p.className = 'particle';
+      p.style.left = Math.random() * 100 + 'vw';
+      p.style.width = (Math.random() * 2 + 1) + 'px';
+      p.style.height = p.style.width;
+      p.style.animationDuration = (Math.random() * 15 + 10) + 's';
+      p.style.animationDelay = (Math.random() * 15) + 's';
+      p.style.setProperty('--drift', (Math.random() * 100 - 50) + 'px');
+      p.style.opacity = Math.random() * 0.5;
+      container.appendChild(p);
+    }
+  })();
+
+  // ── NAVBAR SCROLL ──
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) navbar.classList.add('scrolled');
+    else navbar.classList.remove('scrolled');
+    revealOnScroll();
+  });
+
+  // ── PAGE SWITCHING ──
+  function showPage(id) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById('page-' + id).classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    setTimeout(revealOnScroll, 100);
+    if (id === 'home') setTimeout(animateCounters, 500);
+  }
+
+  // ── SCROLL REVEAL ──
+  function revealOnScroll() {
+    document.querySelectorAll('.reveal').forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 80) el.classList.add('visible');
+    });
+  }
+  revealOnScroll();
+
+  // ── COUNTER ANIMATION ──
+  function animateCounters() {
+    document.querySelectorAll('[data-target]').forEach(el => {
+      const target = parseInt(el.getAttribute('data-target'));
+      let current = 0;
+      const inc = target / 40;
+      const timer = setInterval(() => {
+        current += inc;
+        if (current >= target) { el.textContent = target; clearInterval(timer); }
+        else el.textContent = Math.floor(current);
+      }, 40);
+    });
+  }
+  setTimeout(animateCounters, 2800);
+
+  // ── FAQ ──
+  function toggleFaq(el) {
+    const answer = el.nextElementSibling;
+    const isOpen = answer.classList.contains('open');
+    document.querySelectorAll('.faq-a').forEach(a => a.classList.remove('open'));
+    document.querySelectorAll('.faq-q').forEach(q => q.classList.remove('open'));
+    if (!isOpen) {
+      answer.classList.add('open');
+      el.classList.add('open');
+    }
+  }
+
+  // ── MOBILE MENU ──
+  function toggleMobile() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+
+  // Trigger initial reveals
+  setTimeout(revealOnScroll, 200);
+</script>
+</body>
+</html>
